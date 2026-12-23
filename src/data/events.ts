@@ -83,6 +83,27 @@ export const events: EventItem[] = [
     photos: [photo("innovation-camp", 1200, 1600, "Speaker presenting the Innovation Camp", "Palestrante apresentando o Innovation Camp")],
   },
   {
+    title: { en: "Visit to Dell", pt: "Visita à Dell" },
+    place: "Dell Technologies, Eldorado do Sul",
+    description: {
+      en: "A visit to the Dell campus with my class.",
+      pt: "Visita ao campus da Dell com a minha turma.",
+    },
+    photos: [
+      photo("dell", 1200, 1400, "Class gathered in front of the Dell Technologies building", "Turma reunida em frente ao prédio da Dell Technologies"),
+      photo("dell-sign", 550, 1190, "Dell Technologies sign at the Eldorado do Sul campus", "Placa da Dell Technologies no campus de Eldorado do Sul"),
+    ],
+  },
+  {
+    title: { en: "NTT Data talk", pt: "Palestra da NTT Data" },
+    place: "Unisinos São Leopoldo",
+    description: {
+      en: "Talk on infrastructure and artificial intelligence.",
+      pt: "Palestra sobre infraestrutura e inteligência artificial.",
+    },
+    photos: [photo("ntt-data", 900, 750, "Room of the NTT Data talk at Unisinos", "Sala da palestra da NTT Data na Unisinos")],
+  },
+  {
     title: { en: "#TechEmMassa", pt: "#TechEmMassa" },
     place: "Residência Full Stack 5.0",
     description: {
