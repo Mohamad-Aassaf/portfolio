@@ -13,7 +13,7 @@ export function ProjectCover({ project: { screenshots }, lang, className = "" }:
     return (
       <div className={`flex h-full w-full items-center justify-center gap-[6%] p-[5%] ${background} ${className}`}>
         {phones.map((photo) => (
-          <Image key={photo.src} src={photo.src} width={photo.width} height={photo.height} alt={photo.alt[lang]} className="h-full w-auto rounded-2xl object-contain" />
+          <Image key={photo.src} src={photo.src} width={photo.width} height={photo.height} alt={photo.alt[lang]} className="h-full w-auto min-w-0 rounded-2xl object-contain" />
         ))}
       </div>
     );

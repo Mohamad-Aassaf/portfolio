@@ -26,9 +26,9 @@ export function Header({ lang, t }: { lang: Lang; t: Dictionary["nav"] }) {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-ink/85 backdrop-blur-md">
-      <div className="shell flex h-16 items-center justify-between gap-6">
-        <Link href={`/${lang}`} aria-label={`Mohamad Assaf, ${t.home}`} className="font-display text-xl font-bold tracking-tight">
-          MA<span className="text-sky">.</span>
+      <div className="shell flex h-16 items-center justify-between gap-3 sm:gap-6">
+        <Link href={`/${lang}`} aria-label={`Mohamad Assaf, ${t.home}`} className="font-display text-xl font-bold tracking-tight whitespace-nowrap max-[359px]:text-base">
+          <span className="text-sky">M</span>ohamad <span className="text-sky">A</span>ssaf
         </Link>
 
         <nav

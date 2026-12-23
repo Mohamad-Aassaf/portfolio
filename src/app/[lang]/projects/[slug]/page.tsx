@@ -42,7 +42,7 @@ export default async function ProjectPage({ params }: Props) {
         <Link href={`/${lang}#projects`} className="inline-flex items-center gap-2 py-2 text-muted transition hover:text-text">
           <ArrowLeft aria-hidden className="size-4" /> {t.back}
         </Link>
-        <h1 className="mt-6 text-[clamp(2.75rem,8vw,7rem)] leading-[0.95] font-medium tracking-[-0.045em]">
+        <h1 className="mt-6 text-[clamp(2.75rem,8vw,7rem)] max-[410px]:text-[10.8vw] leading-[0.95] font-medium tracking-[-0.045em]">
           {project.title[lang]}
         </h1>
         <div className="mt-8 grid gap-8 lg:grid-cols-12">
