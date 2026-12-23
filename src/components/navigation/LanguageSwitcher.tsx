@@ -20,11 +20,10 @@ export function LanguageSwitcher({ lang, label }: { lang: Lang; label: string })
           aria-label={option === "en" ? "English" : "Português"}
           aria-current={option === lang ? "true" : undefined}
           scroll={false}
-          className="flex h-8 min-w-10 items-center justify-center gap-2 rounded-full text-muted sm:px-3 transition hover:text-text aria-[current]:bg-text aria-[current]:text-ink"
+          className="flex h-8 items-center gap-1 rounded-full px-1.5 max-[359px]:px-0.5 text-muted sm:gap-2 sm:px-3 transition hover:text-text aria-[current]:bg-text aria-[current]:text-ink"
         >
-          <Flag lang={option} className="h-4 w-6 rounded-[3px]" />
-          {/* No celular fica só a bandeira, para caber ao lado do nome. */}
-          <span className="hidden sm:inline">{option.toUpperCase()}</span>
+          <Flag lang={option} className="h-3 w-4.5 rounded-[2px] sm:h-4 sm:w-6 sm:rounded-[3px]" />
+          {option.toUpperCase()}
         </Link>
       ))}
     </div>
