@@ -51,7 +51,7 @@ export const events: EventItem[] = [
   },
   {
     title: { en: "Code@Night at SAP", pt: "Code@Night na SAP" },
-    place: "SAP Labs, São Leopoldo",
+    place: "SAP Labs Latin America, Tecnosinos, São Leopoldo",
     description: {
       en: "Programming marathon organized by Unisinos with SAP. I solved programming challenges in a team with Nicolas and Ygor.",
       pt: "Maratona de programação da Unisinos com a SAP. Resolvi desafios de programação em equipe com Nicolas e Ygor.",
@@ -111,14 +111,14 @@ export const otherEvents: EventItem[] = [
     title: { en: "GC Impulsa 2026", pt: "GC Impulsa 2026" },
     place: "Comunidade Alumni, Geração Caldeira",
     description: {
-      en: "Meeting of the Geração Caldeira alumni community.",
-      pt: "Encontro da comunidade de ex-alunos do Geração Caldeira.",
+      en: "Program for Geração Caldeira alumni who created companies and projects that are growing. The winner receives prizes to boost their project. I attended the final as a spectator.",
+      pt: "Programa para ex-alunos do Geração Caldeira que criaram empresas e projetos em crescimento. O vencedor ganha prêmios para impulsionar o seu projeto. Assisti à final.",
     },
     photos: [photo("gc-impulsa", 1200, 1600, "Room with chairs and a screen showing Comunidade Alumni, GC Impulsa 2026", "Sala com cadeiras e uma tela com a marca Comunidade Alumni, GC Impulsa 2026")],
   },
   {
     title: { en: "Banrieduca talk", pt: "Palestra do Banrieduca" },
-    place: "Banrisul, Geração Caldeira",
+    place: "Instituto Caldeira, Porto Alegre",
     description: {
       en: "Talk on financial education by Banrisul's program, including how to recognize Pix (instant payment) scams.",
       pt: "Palestra de educação financeira do programa do Banrisul, incluindo como reconhecer golpes de Pix.",

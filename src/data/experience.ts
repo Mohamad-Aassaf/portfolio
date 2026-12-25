@@ -16,6 +16,7 @@ const logos = {
   ifsul: { name: "IFSul", src: "/images/logos/ifsul.png", width: 723, height: 200, className: "h-11 w-auto" },
   geracaoCaldeira: { name: "Geração Caldeira", src: "/images/logos/geracao-caldeira.svg", width: 1506, height: 745, className: "h-16 w-auto" },
   institutoCaldeira: { name: "Instituto Caldeira", src: "/images/logos/instituto-caldeira.png", width: 254, height: 240, className: "h-16 w-auto" },
+  teamlogic: { name: "TeamLogic IT", src: "/images/logos/teamlogic-it.png", width: 200, height: 200, className: "size-16 rounded-xl" },
   tere: { name: "Terê", src: "/images/logos/tere.png", width: 81, height: 49, className: "h-10 w-auto" },
 } satisfies Record<string, Logo>;
 
@@ -45,10 +46,14 @@ export const academic: Experience[] = [
 
 export const professional: Experience[] = [
   {
-    // Falta a data e as atividades: preencha quando estiverem confirmadas.
-    period: { en: "New role", pt: "Nova experiência" },
+    period: { en: "Starting in January 2027", pt: "A partir de janeiro de 2027" },
     title: { en: "Independent Contractor – IT Support Intern", pt: "Independent Contractor – IT Support Intern" },
-    place: { en: "Teamlogic IT · DTX Aerospace, Porto Alegre, Brazil", pt: "Teamlogic IT · DTX Aerospace, Porto Alegre, Brasil" },
+    place: { en: "TeamLogic IT · DTX Aerospace, Porto Alegre, Brazil", pt: "TeamLogic IT · DTX Aerospace, Porto Alegre, Brasil" },
+    description: {
+      en: "I will work with IT infrastructure and customer support.",
+      pt: "Vou atuar com infraestrutura de TI e suporte ao cliente.",
+    },
+    logos: [logos.teamlogic],
   },
   {
     period: { en: "August to December 2026", pt: "Agosto a dezembro de 2026" },
