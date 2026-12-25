@@ -8,5 +8,4 @@ export const site = {
   email: "mohamad.assaf.dev@gmail.com",
   linkedin: "https://www.linkedin.com/in/mohamad-assaf-91aba22a4",
   github: "https://github.com/Mohamad-Aassaf",
-  cv: "/cv/mohamad-assaf-cv.pdf",
 };

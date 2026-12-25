@@ -90,6 +90,7 @@ const en = {
     email: "Email",
     cv: "Download CV",
     cvNote: "PDF, in English",
+    cvFile: "/cv/mohamad-assaf-cv-en.pdf",
     form: {
       name: "Name",
       email: "Email",
@@ -208,7 +209,8 @@ const pt: Dictionary = {
     title: "Tem uma ideia? Vamos construir algo que faça diferença.",
     email: "E-mail",
     cv: "Baixar currículo",
-    cvNote: "PDF, em inglês",
+    cvNote: "PDF, em português",
+    cvFile: "/cv/mohamad-assaf-cv-pt.pdf",
     form: {
       name: "Nome",
       email: "E-mail",

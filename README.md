@@ -15,18 +15,19 @@ Abra http://localhost:3000. Antes de publicar, confira com `npm run build`.
 
 | O quê | Arquivo |
 |---|---|
-| E-mail, LinkedIn, GitHub, currículo | `src/data/site.ts` |
+| E-mail, LinkedIn, GitHub | `src/data/site.ts` |
 | Projetos (links, textos, capturas de tela) | `src/data/projects.ts` |
 | Carreira acadêmica e profissional | `src/data/experience.ts` |
 | Conquistas e eventos (destaque, cartões e lista curta) | `src/data/events.ts` |
 | Habilidades | `src/data/skills.ts` |
 | Demais textos, em inglês e português | `src/data/dictionary.ts` |
 | Cores e fontes | `src/app/globals.css` |
-| Currículo em PDF | `public/cv/mohamad-assaf-cv.pdf` |
+| Currículos em PDF | `public/cv` (um por idioma) |
 
 - **Link de projeto:** preencha `github` ou `demo` no projeto e o botão aparece.
 - **Captura de tela:** salve em `public/images/projects` e preencha `screenshots`. A primeira vira a capa. Para usar um vídeo no lugar dela, salve em `public/videos` e preencha `video`.
 - **Ampliar imagem:** envolva a imagem em `Lightbox` (`src/components/ui/Lightbox.tsx`) com a lista de fotos do grupo.
+- **Currículo:** edite o HTML em `cv`, abra no Chrome, use Imprimir, Salvar como PDF, e salve em `public/cv` com o mesmo nome.
 - **Logo de ferramenta:** copie o `path` de simpleicons.org para `src/data/logos.ts`, com o mesmo nome usado em `skills.ts`.
 - **Projeto novo:** acrescente em `projects.ts` com `screenshots`. Se foi em grupo, preencha `team`.
 

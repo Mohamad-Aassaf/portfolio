@@ -108,6 +108,27 @@ export const otherEvents: EventItem[] = [
     ],
   },
   {
+    title: { en: "GC Impulsa 2026", pt: "GC Impulsa 2026" },
+    place: "Comunidade Alumni, Geração Caldeira",
+    description: {
+      en: "Meeting of the Geração Caldeira alumni community.",
+      pt: "Encontro da comunidade de ex-alunos do Geração Caldeira.",
+    },
+    photos: [photo("gc-impulsa", 1200, 1600, "Room with chairs and a screen showing Comunidade Alumni, GC Impulsa 2026", "Sala com cadeiras e uma tela com a marca Comunidade Alumni, GC Impulsa 2026")],
+  },
+  {
+    title: { en: "Banrieduca talk", pt: "Palestra do Banrieduca" },
+    place: "Banrisul, Geração Caldeira",
+    description: {
+      en: "Talk on financial education by Banrisul's program, including how to recognize Pix (instant payment) scams.",
+      pt: "Palestra de educação financeira do programa do Banrisul, incluindo como reconhecer golpes de Pix.",
+    },
+    photos: [
+      photo("banrieduca", 1200, 1600, "Two speakers and a slide about types of Pix scams", "Dois palestrantes e um slide sobre tipos de golpes de Pix"),
+      photo("banrieduca-closing", 1200, 1600, "Closing slide of the Banrieduca talk", "Slide de encerramento da palestra do Banrieduca"),
+    ],
+  },
+  {
     title: { en: "Visit to Dell", pt: "Visita à Dell" },
     place: "Dell Technologies, Eldorado do Sul",
     description: {

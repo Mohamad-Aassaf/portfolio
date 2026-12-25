@@ -10,7 +10,7 @@ export function Contact({ t }: { t: Dictionary["contact"] }) {
     { label: "LinkedIn", detail: site.name, href: site.linkedin, Icon: LinkedInIcon },
     { label: "GitHub", detail: "Mohamad-Aassaf", href: site.github, Icon: GitHubIcon },
     { label: t.email, detail: site.email, href: `mailto:${site.email}`, Icon: Mail },
-    { label: t.cv, detail: t.cvNote, href: site.cv, Icon: Download },
+    { label: t.cv, detail: t.cvNote, href: t.cvFile, Icon: Download },
   ];
 
   return (
@@ -27,7 +27,7 @@ export function Contact({ t }: { t: Dictionary["contact"] }) {
             <li key={label}>
               <a
                 href={href}
-                download={href === site.cv || undefined}
+                download={href === t.cvFile || undefined}
                 {...(href.startsWith("http") && { target: "_blank", rel: "noreferrer" })}
                 className="group flex items-center gap-5 border-t border-line py-5"
               >

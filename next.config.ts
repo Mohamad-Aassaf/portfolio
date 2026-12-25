@@ -5,7 +5,11 @@ const config: NextConfig = {
   turbopack: { root: __dirname },
   images: { qualities: [75, 90] },
   async redirects() {
-    return [{ source: "/", destination: "/en", permanent: false }];
+    return [
+      { source: "/", destination: "/en", permanent: false },
+      // Endereço do currículo antigo.
+      { source: "/cv/mohamad-assaf-cv.pdf", destination: "/cv/mohamad-assaf-cv-en.pdf", permanent: false },
+    ];
   },
 };
 
