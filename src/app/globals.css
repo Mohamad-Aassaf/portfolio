@@ -23,6 +23,12 @@
     color-scheme: dark;
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
+    scrollbar-gutter: stable;
+  }
+
+  /* Com uma imagem ampliada, a página de trás não rola. */
+  html:has(dialog[open]) {
+    overflow: hidden;
   }
 
   h1, h2, h3 {

@@ -4,8 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Reveal } from "@/components/animations/Reveal";
-import { ProjectCover } from "@/components/projects/ProjectCover";
 import { ButtonLink } from "@/components/ui/Button";
+import { Lightbox } from "@/components/ui/Lightbox";
 import { Tags } from "@/components/ui/Tags";
 import { dictionary } from "@/data/dictionary";
 import { getProject, projects } from "@/data/projects";
@@ -35,6 +35,8 @@ export default async function ProjectPage({ params }: Props) {
   const next = projects[(projects.indexOf(project) + 1) % projects.length];
   const { github, demo, screenshots, video, teamPhoto } = project;
   const [main, ...others] = screenshots.filter(({ width, height }) => width > height);
+  // Tudo que abre ampliado. Com vídeo, a primeira tela é só a imagem de espera.
+  const gallery = [...screenshots.slice(video ? 1 : 0), ...(teamPhoto ? [teamPhoto] : [])];
 
   return (
     <article className="pt-28 lg:pt-36">
@@ -61,7 +63,7 @@ export default async function ProjectPage({ params }: Props) {
         </div>
       </header>
 
-      {/* Tela larga aparece inteira; telas de celular usam a capa. */}
+      {/* Tela larga aparece inteira; telas de celular ficam lado a lado. */}
       {main ? (
         <div className="shell mt-14 lg:mt-20">
           {video ? (
@@ -79,12 +81,18 @@ export default async function ProjectPage({ params }: Props) {
               className="h-auto w-full rounded-2xl border border-line"
             />
           ) : (
-            <Screenshot photo={main} lang={lang} priority />
+            <Screenshot photo={main} photos={gallery} lang={lang} priority />
           )}
         </div>
       ) : (
-        <div className="mt-14 h-[56vw] max-h-[42rem] min-h-72 border-y border-line lg:mt-20">
-          <ProjectCover project={project} lang={lang} />
+        <div className="mt-14 border-y border-line bg-[radial-gradient(circle_at_70%_20%,#1a3364,#0c1629_65%)] py-10 lg:mt-20 lg:py-16">
+          <div className="shell flex justify-center gap-3 sm:gap-8 lg:gap-12">
+            {screenshots.map((photo, index) => (
+              <Lightbox key={photo.src} photos={gallery} index={index} lang={lang} className="min-w-0 max-w-72">
+                <Image src={photo.src} width={photo.width} height={photo.height} alt="" quality={90} sizes="(min-width: 1024px) 288px, 30vw" className="w-full rounded-xl border border-line lg:rounded-2xl" />
+              </Lightbox>
+            ))}
+          </div>
         </div>
       )}
 
@@ -109,10 +117,10 @@ export default async function ProjectPage({ params }: Props) {
       </section>
 
       {others.map((photo) => (
-        <div key={photo.src} className="shell pb-24"><Screenshot photo={photo} lang={lang} /></div>
+        <div key={photo.src} className="shell pb-24"><Screenshot photo={photo} photos={gallery} lang={lang} /></div>
       ))}
 
-      {teamPhoto && <div className="shell pb-24 lg:pb-32"><Screenshot photo={teamPhoto} lang={lang} /></div>}
+      {teamPhoto && <div className="shell pb-24 lg:pb-32"><Screenshot photo={teamPhoto} photos={gallery} lang={lang} /></div>}
 
       <section className="border-t border-line bg-panel/50 py-24 lg:py-32">
         <Reveal className="shell grid gap-10 lg:grid-cols-12">
@@ -137,16 +145,19 @@ export default async function ProjectPage({ params }: Props) {
   );
 }
 
-function Screenshot({ photo, lang, priority }: { photo: Photo; lang: Lang; priority?: boolean }) {
+function Screenshot({ photo, photos, lang, priority }: { photo: Photo; photos: Photo[]; lang: Lang; priority?: boolean }) {
   return (
-    <Image
-      src={photo.src}
-      width={photo.width}
-      height={photo.height}
-      alt={photo.alt[lang]}
-      preload={priority}
-      sizes="(min-width: 1344px) 1232px, 92vw"
-      className="w-full rounded-2xl border border-line"
-    />
+    <Lightbox photos={photos} index={photos.indexOf(photo)} lang={lang} className="block w-full">
+      <Image
+        src={photo.src}
+        width={photo.width}
+        height={photo.height}
+        alt=""
+        quality={90}
+        preload={priority}
+        sizes="(min-width: 1344px) 1232px, 92vw"
+        className="w-full rounded-2xl border border-line transition-colors hover:border-sky/50"
+      />
+    </Lightbox>
   );
 }

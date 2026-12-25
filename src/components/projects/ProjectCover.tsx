@@ -11,9 +11,9 @@ export function ProjectCover({ project: { screenshots }, lang, className = "" }:
   const phones = screenshots.filter(({ width, height }) => height > width);
   if (phones.length > 0) {
     return (
-      <div className={`flex h-full w-full items-center justify-center gap-[6%] p-[5%] ${background} ${className}`}>
+      <div className={`flex h-full w-full items-center justify-center gap-[4%] p-[5%] ${background} ${className}`}>
         {phones.map((photo) => (
-          <Image key={photo.src} src={photo.src} width={photo.width} height={photo.height} alt={photo.alt[lang]} className="h-full w-auto min-w-0 rounded-2xl object-contain" />
+          <Image key={photo.src} src={photo.src} width={photo.width} height={photo.height} alt={photo.alt[lang]} sizes="(min-width: 1024px) 220px, 28vw" className="h-full w-auto min-w-0 rounded-xl object-contain" />
         ))}
       </div>
     );
@@ -21,7 +21,7 @@ export function ProjectCover({ project: { screenshots }, lang, className = "" }:
   const [{ src, alt }] = screenshots;
   return (
     <div className={`relative h-full w-full ${className}`}>
-      <Image src={src} fill alt={alt[lang]} sizes="(min-width: 1024px) 720px, 92vw" className="object-cover object-left-top" />
+      <Image src={src} fill alt={alt[lang]} quality={90} sizes="(min-width: 1024px) 720px, 92vw" className="object-cover object-left-top" />
     </div>
   );
 }

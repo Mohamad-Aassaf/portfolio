@@ -20,6 +20,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
     "@context": "https://schema.org",
     "@type": "Person",
     name: site.name,
+    jobTitle: t.hero.title.join(" "),
     url: site.url,
     sameAs: [site.linkedin, site.github],
   };
@@ -29,7 +30,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
       <Intro />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }} />
       <Hero t={t.hero} />
-      <About t={t.about} />
+      <About lang={lang} t={t.about} />
       <Projects lang={lang} t={t.projects} />
       <Journey lang={lang} t={t.experience} />
       <Events lang={lang} t={t.events} />

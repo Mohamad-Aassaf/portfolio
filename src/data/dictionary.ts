@@ -2,9 +2,9 @@ import type { Lang } from "@/lib/i18n";
 
 const en = {
   meta: {
-    title: "Mohamad Assaf | Software Developer, AI & Data",
+    title: "Mohamad Assaf | Technology Professional",
     description:
-      "Portfolio of Mohamad Assaf, a software developer building digital products with Java, Spring Boot, JavaScript and artificial intelligence.",
+      "Portfolio of Mohamad Assaf, a technology professional interested in IT support, infrastructure, data, artificial intelligence and software development.",
   },
   nav: {
     label: "Main navigation",
@@ -21,10 +21,11 @@ const en = {
     skip: "Skip to content",
   },
   hero: {
-    tagline: "Building ideas into reality.",
-    roles: "Software Developer · AI & Data · Product Builder",
+    title: ["Technology", "Professional"],
+    areas: "IT · Infrastructure · Data · Technology Operations",
+    tagline: "Exploring technology. Building solutions. Connecting people.",
     intro:
-      "I build digital products, explore emerging technologies, and transform ideas into practical solutions.",
+      "I enjoy solving technical challenges, improving processes and exploring how technology can create meaningful impact.",
     primary: "Explore my work",
     secondary: "Get in touch",
     scroll: "Scroll",
@@ -34,27 +35,36 @@ const en = {
     photoChallenge: "Mohamad Assaf at a table with a laptop during the Geração Caldeira challenge",
     title: "Curiosity drives innovation. Building makes it real.",
     paragraphs: [
-      "I'm a software developer passionate about building digital products, exploring emerging technologies and turning complex problems into practical solutions.",
-      "My interests span software engineering, data and product development. I enjoy working across the entire process, from understanding a problem to designing and building a solution.",
+      "I'm a technology professional with interests across different areas of IT. I like solving technical problems, understanding how systems work and improving processes.",
+      "I have worked with technical support, network maintenance and e-commerce operations, and I also build software and data projects.",
       "I have a genuine interest in artificial intelligence and prompt engineering. I like to understand how models respond, try different ways of giving them instructions and context, and bring that into products, like the AI tutor in EduFinance.",
-      "I also enjoy project leadership and management, as well as infrastructure and networking.",
+      "I enjoy working with people and look for roles that combine technical knowledge, an operational view and collaboration, with room to grow into leadership.",
+    ],
+    areasTitle: "Areas of interest",
+    areas: [
+      "IT Support & Technical Support",
+      "IT Infrastructure & Networking",
+      "Data Analysis & Artificial Intelligence",
+      "Software Development",
+      "IT Operations & Technology Management",
+      "Project Coordination, Collaboration & Leadership",
     ],
     highlights: [
+      { title: "Unisinos, 2027", text: "Bachelor's degree in Computer Science, with a scholarship from Instituto Caldeira and Unisinos." },
       { title: "IFSul", text: "Technical education in Systems Development. Final project graded 10 out of 10." },
       { title: "Geração Caldeira 2026", text: "AI & Data track, first in my class. One of 200 people selected from more than 35,000 applicants." },
       { title: "Destaque do Dale", text: "Recognition given at the Geração Caldeira graduation to a student of the AI & Data track." },
-      { title: "Professional experience", text: "Technology, technical support and digital operations." },
+      { title: "Professional experience", text: "Technical support, networks and digital operations." },
       { title: "Independent projects", text: "Software designed and built on my own initiative." },
     ],
   },
   projects: {
     title: "Featured projects",
     intro: "Products and experiments, from career opportunities and financial education to online games.",
-    view: "View project",
+    details: "Details",
     back: "All projects",
     next: "Next project",
     more: "More projects",
-    code: "Code",
     live: "Live demo",
     technologies: "Technologies",
     highlights: "What it does",
@@ -68,8 +78,9 @@ const en = {
     professional: "Professional path",
   },
   events: {
-    title: "Events",
-    intro: "Competitions, fairs and talks I took part in.",
+    title: "Achievements and events",
+    intro: "Recognition, challenges and practical work in technology and innovation.",
+    more: "Also took part in",
   },
   skills: {
     title: "Skills and technologies",
@@ -96,6 +107,7 @@ const en = {
       },
     },
   },
+  lightbox: { label: "Enlarged image", open: "Enlarge image", close: "Close", previous: "Previous image", next: "Next image" },
   footer: { top: "Back to top" },
   notFound: {
     title: "This page doesn't exist.",
@@ -109,9 +121,9 @@ export type Dictionary = typeof en;
 
 const pt: Dictionary = {
   meta: {
-    title: "Mohamad Assaf | Desenvolvedor de Software, IA e Dados",
+    title: "Mohamad Assaf | Profissional de Tecnologia",
     description:
-      "Portfólio de Mohamad Assaf, desenvolvedor de software que cria produtos digitais com Java, Spring Boot, JavaScript e inteligência artificial.",
+      "Portfólio de Mohamad Assaf, profissional de tecnologia com interesse em suporte de TI, infraestrutura, dados, inteligência artificial e desenvolvimento de software.",
   },
   nav: {
     label: "Navegação principal",
@@ -128,10 +140,11 @@ const pt: Dictionary = {
     skip: "Pular para o conteúdo",
   },
   hero: {
-    tagline: "Transformando ideias em realidade.",
-    roles: "Desenvolvedor de Software · IA e Dados · Criador de Produtos",
+    title: ["Profissional", "de Tecnologia"],
+    areas: "TI · Infraestrutura · Dados · Operações de Tecnologia",
+    tagline: "Explorando tecnologia. Construindo soluções. Conectando pessoas.",
     intro:
-      "Crio produtos digitais, exploro tecnologias emergentes e transformo ideias em soluções práticas.",
+      "Gosto de resolver desafios técnicos, melhorar processos e explorar como a tecnologia pode gerar um impacto relevante.",
     primary: "Ver meus projetos",
     secondary: "Entrar em contato",
     scroll: "Role",
@@ -141,27 +154,36 @@ const pt: Dictionary = {
     photoChallenge: "Mohamad Assaf à mesa com um notebook durante o Desafio GC",
     title: "A curiosidade move a inovação. Construir a torna real.",
     paragraphs: [
-      "Sou um desenvolvedor de software apaixonado por criar produtos digitais, explorar tecnologias emergentes e transformar problemas complexos em soluções práticas.",
-      "Meus interesses passam por engenharia de software, dados e desenvolvimento de produtos. Gosto de participar do processo inteiro, de entender o problema a projetar e construir a solução.",
+      "Sou um profissional de tecnologia com interesses em diferentes áreas da TI. Gosto de resolver problemas técnicos, entender como os sistemas funcionam e melhorar processos.",
+      "Já trabalhei com suporte técnico, manutenção de rede e operações de e-commerce, e também desenvolvo software e projetos de dados.",
       "Tenho um interesse real por inteligência artificial e engenharia de prompts. Gosto de entender como os modelos respondem, testar formas diferentes de dar instruções e contexto, e levar isso para produtos, como o tutor de IA do EduFinance.",
-      "Também gosto de liderança e gestão de projetos, além de infraestrutura e redes.",
+      "Gosto de trabalhar com pessoas e busco posições que unam conhecimento técnico, visão operacional e colaboração, com espaço para crescer em direção à liderança.",
+    ],
+    areasTitle: "Áreas de interesse",
+    areas: [
+      "Suporte de TI e Suporte Técnico",
+      "Infraestrutura de TI e Redes",
+      "Análise de Dados e Inteligência Artificial",
+      "Desenvolvimento de Software",
+      "Operações de TI e Gestão de Tecnologia",
+      "Coordenação de Projetos, Colaboração e Liderança",
     ],
     highlights: [
+      { title: "Unisinos, 2027", text: "Bacharelado em Ciência da Computação, com bolsa do Instituto Caldeira e da Unisinos." },
       { title: "IFSul", text: "Formação técnica em Desenvolvimento de Sistemas. Trabalho de conclusão com nota 10." },
       { title: "Geração Caldeira 2026", text: "Trilha de IA e Dados, 1º lugar da turma. Um dos 200 selecionados entre mais de 35 mil inscritos." },
       { title: "Destaque do Dale", text: "Reconhecimento da trilha de IA e Dados, entregue na formatura do Geração Caldeira." },
-      { title: "Experiência profissional", text: "Tecnologia, suporte técnico e operações digitais." },
+      { title: "Experiência profissional", text: "Suporte técnico, redes e operações digitais." },
       { title: "Projetos independentes", text: "Software projetado e construído por iniciativa própria." },
     ],
   },
   projects: {
     title: "Projetos em destaque",
     intro: "Produtos e experimentos, de oportunidades de carreira e educação financeira a jogos online.",
-    view: "Ver projeto",
+    details: "Detalhes",
     back: "Todos os projetos",
     next: "Próximo projeto",
     more: "Mais projetos",
-    code: "Código",
     live: "Demonstração",
     technologies: "Tecnologias",
     highlights: "O que ele faz",
@@ -175,8 +197,9 @@ const pt: Dictionary = {
     professional: "Carreira profissional",
   },
   events: {
-    title: "Participação em eventos",
-    intro: "Competições, feiras e palestras de que participei.",
+    title: "Conquistas e eventos",
+    intro: "Reconhecimentos, desafios e entregas práticas em tecnologia e inovação.",
+    more: "Também participei",
   },
   skills: {
     title: "Habilidades e tecnologias",
@@ -203,6 +226,7 @@ const pt: Dictionary = {
       },
     },
   },
+  lightbox: { label: "Imagem ampliada", open: "Ampliar imagem", close: "Fechar", previous: "Imagem anterior", next: "Próxima imagem" },
   footer: { top: "Voltar ao topo" },
   notFound: {
     title: "Esta página não existe.",

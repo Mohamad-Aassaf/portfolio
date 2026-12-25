@@ -18,7 +18,7 @@ Abra http://localhost:3000. Antes de publicar, confira com `npm run build`.
 | E-mail, LinkedIn, GitHub, currículo | `src/data/site.ts` |
 | Projetos (links, textos, capturas de tela) | `src/data/projects.ts` |
 | Carreira acadêmica e profissional | `src/data/experience.ts` |
-| Eventos | `src/data/events.ts` |
+| Conquistas e eventos (destaque, cartões e lista curta) | `src/data/events.ts` |
 | Habilidades | `src/data/skills.ts` |
 | Demais textos, em inglês e português | `src/data/dictionary.ts` |
 | Cores e fontes | `src/app/globals.css` |
@@ -26,6 +26,7 @@ Abra http://localhost:3000. Antes de publicar, confira com `npm run build`.
 
 - **Link de projeto:** preencha `github` ou `demo` no projeto e o botão aparece.
 - **Captura de tela:** salve em `public/images/projects` e preencha `screenshots`. A primeira vira a capa. Para usar um vídeo no lugar dela, salve em `public/videos` e preencha `video`.
+- **Ampliar imagem:** envolva a imagem em `Lightbox` (`src/components/ui/Lightbox.tsx`) com a lista de fotos do grupo.
 - **Logo de ferramenta:** copie o `path` de simpleicons.org para `src/data/logos.ts`, com o mesmo nome usado em `skills.ts`.
 - **Projeto novo:** acrescente em `projects.ts` com `screenshots`. Se foi em grupo, preencha `team`.
 

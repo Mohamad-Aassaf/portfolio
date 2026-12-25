@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Reveal } from "@/components/animations/Reveal";
 import { TimelineLine } from "@/components/animations/TimelineLine";
+import { Lightbox } from "@/components/ui/Lightbox";
 import type { Dictionary } from "@/data/dictionary";
 import { academic, professional, type Experience } from "@/data/experience";
 import type { Lang } from "@/lib/i18n";
@@ -11,8 +12,8 @@ export function Journey({ lang, t }: { lang: Lang; t: Dictionary["experience"] }
       <Reveal>
         <h2 className="headline">{t.title}</h2>
       </Reveal>
-      <Timeline title={t.academic} items={academic} lang={lang} />
       <Timeline title={t.professional} items={professional} lang={lang} />
+      <Timeline title={t.academic} items={academic} lang={lang} />
     </section>
   );
 }
@@ -44,19 +45,20 @@ function Timeline({ title, items, lang }: { title: string; items: Experience[]; 
                 <div className="md:col-span-2 md:pl-6">
                   <h4 className="font-display text-2xl leading-tight font-medium tracking-tight lg:text-3xl">{item.title[lang]}</h4>
                   <p className="mt-2 text-text">{item.place[lang]}</p>
-                  <p className="mt-4 max-w-[58ch] leading-relaxed text-muted">{item.description[lang]}</p>
+                  {item.description && <p className="mt-4 max-w-[58ch] leading-relaxed text-muted">{item.description[lang]}</p>}
                   {item.photos && (
                     <div className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-3">
-                      {item.photos.map((photo) => (
-                        <Image
-                          key={photo.src}
-                          src={photo.src}
-                          width={photo.width}
-                          height={photo.height}
-                          alt={photo.alt[lang]}
-                          sizes="(min-width: 768px) 260px, 45vw"
-                          className="aspect-4/3 w-full rounded-xl border border-line object-cover"
-                        />
+                      {item.photos.map((photo, index, photos) => (
+                        <Lightbox key={photo.src} photos={photos} index={index} lang={lang}>
+                          <Image
+                            src={photo.src}
+                            width={photo.width}
+                            height={photo.height}
+                            alt=""
+                            sizes="(min-width: 768px) 260px, 45vw"
+                            className="aspect-4/3 w-full rounded-xl border border-line object-cover transition-colors hover:border-sky/50"
+                          />
+                        </Lightbox>
                       ))}
                     </div>
                   )}

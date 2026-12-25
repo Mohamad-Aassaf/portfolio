@@ -1,9 +1,11 @@
 import Image from "next/image";
 import { Parallax } from "@/components/animations/Parallax";
 import { Reveal } from "@/components/animations/Reveal";
+import { Tags } from "@/components/ui/Tags";
 import type { Dictionary } from "@/data/dictionary";
+import type { Lang } from "@/lib/i18n";
 
-export function About({ t }: { t: Dictionary["about"] }) {
+export function About({ lang, t }: { lang: Lang; t: Dictionary["about"] }) {
   return (
     <section id="about" className="shell py-28 lg:py-44">
       <Reveal>
@@ -38,6 +40,8 @@ export function About({ t }: { t: Dictionary["about"] }) {
               <p key={paragraph} className={index === 0 ? "text-xl text-text" : ""}>{paragraph}</p>
             ))}
           </div>
+          <h3 className="mt-12 mb-5 font-display text-xl">{t.areasTitle}</h3>
+          <Tags items={t.areas} lang={lang} label={t.areasTitle} />
           <dl className="mt-14">
           {t.highlights.map((item) => (
             <Reveal key={item.title}>

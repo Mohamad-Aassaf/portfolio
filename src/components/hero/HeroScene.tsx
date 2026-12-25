@@ -54,6 +54,8 @@ function Sculpture({ still, onReady }: { still: boolean; onReady: () => void }) 
   const time = useRef(0);
   const drag = useRef({ active: false, x: 0, y: 0, speed: 0, rest: 0 });
   const canvas = useThree((state) => state.gl.domElement);
+  // Em áreas estreitas a escultura encolhe, para não ser cortada nem invadir o texto.
+  const scale = useThree((state) => Math.min(1, state.viewport.width / 4.6));
   const invalidate = useThree((state) => state.invalidate);
   const glow = useMemo(makeGlowTexture, []);
 
@@ -146,7 +148,7 @@ function Sculpture({ still, onReady }: { still: boolean; onReady: () => void }) 
   });
 
   return (
-    <group ref={group} rotation-y={still ? -0.3 : -0.9}>
+    <group ref={group} scale={scale} rotation-y={still ? -0.3 : -0.9}>
       <instancedMesh ref={building} args={[box, undefined, slabs.length]} frustumCulled={false}>
         <meshStandardMaterial color="#8fb4ee" metalness={0.35} roughness={0.38} />
       </instancedMesh>

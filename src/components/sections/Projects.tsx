@@ -1,7 +1,6 @@
-import { ArrowUpRight } from "lucide-react";
-import Link from "next/link";
 import { Reveal } from "@/components/animations/Reveal";
 import { ProjectCard } from "@/components/projects/ProjectCard";
+import { ProjectLinks } from "@/components/projects/ProjectLinks";
 import type { Dictionary } from "@/data/dictionary";
 import { moreProjects, projects } from "@/data/projects";
 import type { Lang } from "@/lib/i18n";
@@ -33,10 +32,7 @@ export function Projects({ lang, t }: { lang: Lang; t: Dictionary["projects"] })
                   <p className="mt-1 font-mono text-[0.8125rem] text-muted">{project.technologies}</p>
                 </div>
                 <p className="max-w-[52ch] text-muted lg:col-span-5">{project.description[lang]}</p>
-                <div className="flex gap-6 lg:col-span-3 lg:justify-end">
-                  {project.demo && <TextLink href={project.demo} label={t.live} project={project.title} />}
-                  <TextLink href={project.github} label={t.code} project={project.title} />
-                </div>
+                <ProjectLinks title={project.title} demo={project.demo} github={project.github} t={t} className="self-start lg:col-span-3 lg:justify-end" />
               </li>
             ))}
             {compact.map((project) => (
@@ -46,34 +42,12 @@ export function Projects({ lang, t }: { lang: Lang; t: Dictionary["projects"] })
                   <p className="mt-1 font-mono text-[0.8125rem] text-muted">{project.category[lang]}</p>
                 </div>
                 <p className="max-w-[52ch] text-muted lg:col-span-5">{project.description[lang]}</p>
-                <div className="flex lg:col-span-3 lg:justify-end">
-                  <Link
-                    href={`/${lang}/projects/${project.slug}`}
-                    aria-label={`${t.view}: ${project.title[lang]}`}
-                    className="inline-flex items-center gap-1.5 self-start py-1 transition-colors hover:text-sky"
-                  >
-                    {t.view} <ArrowUpRight aria-hidden className="size-4 text-sky" />
-                  </Link>
-                </div>
+                <ProjectLinks title={project.title[lang]} details={`/${lang}/projects/${project.slug}`} t={t} className="self-start lg:col-span-3 lg:justify-end" />
               </li>
             ))}
           </ul>
         </Reveal>
       </div>
     </section>
-  );
-}
-
-function TextLink({ href, label, project }: { href: string; label: string; project: string }) {
-  return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noreferrer"
-      aria-label={`${label}: ${project}`}
-      className="inline-flex items-center gap-1.5 self-start py-1 transition-colors hover:text-sky"
-    >
-      {label} <ArrowUpRight aria-hidden className="size-4 text-sky" />
-    </a>
   );
 }

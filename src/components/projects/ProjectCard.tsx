@@ -1,4 +1,3 @@
-import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { Reveal } from "@/components/animations/Reveal";
 import { Tilt } from "@/components/animations/Tilt";
@@ -7,6 +6,7 @@ import type { Dictionary } from "@/data/dictionary";
 import type { Project } from "@/data/projects";
 import type { Lang } from "@/lib/i18n";
 import { ProjectCover } from "./ProjectCover";
+import { ProjectLinks } from "./ProjectLinks";
 
 type Props = { project: Project; lang: Lang; t: Dictionary["projects"]; flipped: boolean };
 
@@ -37,10 +37,8 @@ export function ProjectCard({ project, lang, t, flipped }: Props) {
           <div className="mt-6">
             <Tags items={project.technologies} lang={lang} label={t.technologies} />
           </div>
-          <p aria-hidden className="mt-8 inline-flex items-center gap-2 font-medium">
-            {t.view}
-            <ArrowUpRight className="size-5 text-sky transition-transform duration-500 ease-cinema group-hover:translate-x-1 group-hover:-translate-y-1" />
-          </p>
+          {/* Acima do link que cobre o cartão. */}
+          <ProjectLinks title={project.title[lang]} details={`/${lang}/projects/${project.slug}`} demo={project.demo} github={project.github} t={t} className="relative z-20 mt-8 w-fit" />
         </div>
       </article>
     </Reveal>

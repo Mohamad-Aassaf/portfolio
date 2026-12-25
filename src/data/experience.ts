@@ -7,7 +7,7 @@ export type Experience = {
   period: Text;
   title: Text;
   place: Text;
-  description: Text;
+  description?: Text;
   logos?: Logo[];
   photos?: Photo[];
 };
@@ -19,8 +19,18 @@ const logos = {
   tere: { name: "Terê", src: "/images/logos/tere.png", width: 81, height: 49, className: "h-10 w-auto" },
 } satisfies Record<string, Logo>;
 
-// Nas duas listas, do mais antigo para o mais recente.
+// Nas duas listas, do mais recente para o mais antigo.
 export const academic: Experience[] = [
+  {
+    period: { en: "Starting in 2027", pt: "A partir de 2027" },
+    title: { en: "Bachelor's degree in Computer Science", pt: "Bacharelado em Ciência da Computação" },
+    place: { en: "Unisinos, São Leopoldo campus", pt: "Unisinos, campus São Leopoldo" },
+    description: {
+      en: "I will study with a scholarship granted by Instituto Caldeira and Unisinos in recognition of my dedication and motivation.",
+      pt: "Vou estudar com uma bolsa concedida pelo Instituto Caldeira e pela Unisinos, em reconhecimento à minha dedicação e motivação.",
+    },
+    logos: [logos.institutoCaldeira],
+  },
   {
     period: { en: "April 2023 to December 2026", pt: "Abril de 2023 a dezembro de 2026" },
     title: { en: "Technical education in Systems Development", pt: "Formação técnica em Desenvolvimento de Sistemas" },
@@ -30,6 +40,15 @@ export const academic: Experience[] = [
       pt: "Curso técnico integrado ao ensino médio, com o EduFinance, feito em dupla com Ygor Bitencourt, como trabalho de conclusão aprovado com nota 10. Também participei de maratonas de programação, como Code@Night e IFCode.",
     },
     logos: [logos.ifsul],
+  },
+];
+
+export const professional: Experience[] = [
+  {
+    // Falta a data e as atividades: preencha quando estiverem confirmadas.
+    period: { en: "New role", pt: "Nova experiência" },
+    title: { en: "Independent Contractor – IT Support Intern", pt: "Independent Contractor – IT Support Intern" },
+    place: { en: "Teamlogic IT · DTX Aerospace, Porto Alegre, Brazil", pt: "Teamlogic IT · DTX Aerospace, Porto Alegre, Brasil" },
   },
   {
     period: { en: "August to December 2026", pt: "Agosto a dezembro de 2026" },
@@ -42,13 +61,28 @@ export const academic: Experience[] = [
     logos: [logos.geracaoCaldeira, logos.institutoCaldeira],
     photos: [
       { src: "/images/journey/class.jpg", width: 1600, height: 1200, alt: { en: "AI & Data class of Geração Caldeira 2026", pt: "Turma de IA e Dados do Geração Caldeira 2026" } },
-      { src: "/images/journey/awards.jpg", width: 1200, height: 1600, alt: { en: "First place and Destaque do Dale 2026 trophies", pt: "Troféus de 1º lugar e do Destaque do Dale 2026" } },
       { src: "/images/journey/instituto-caldeira.jpg", width: 1200, height: 1600, alt: { en: "Inside Instituto Caldeira", pt: "Interior do Instituto Caldeira" } },
     ],
   },
-];
-
-export const professional: Experience[] = [
+  {
+    period: { en: "Ongoing", pt: "Em andamento" },
+    title: { en: "Independent product development", pt: "Desenvolvimento independente de produtos" },
+    place: { en: "Personal projects", pt: "Projetos pessoais" },
+    description: {
+      en: "Designing and building my own software, from the first idea to a version people can use, such as Truco River, which is online.",
+      pt: "Projeto e construo meus próprios softwares, da primeira ideia a uma versão que as pessoas possam usar, como o Truco River, que está no ar.",
+    },
+  },
+  {
+    period: { en: "March to June 2026", pt: "Março a junho de 2026" },
+    title: { en: "Customer service and e-commerce operations", pt: "Atendimento e operações de e-commerce" },
+    place: { en: "Terê, remote", pt: "Terê, remoto" },
+    description: {
+      en: "Customer support across several channels, store operations with Shopify and ERP, and AI automation for day-to-day processes.",
+      pt: "Atendimento em vários canais, operação da loja com Shopify e ERP, e automação com IA nos processos do dia a dia.",
+    },
+    logos: [logos.tere],
+  },
   {
     period: { en: "May to October 2025", pt: "Maio a outubro de 2025" },
     title: { en: "Technical support intern", pt: "Estagiário de suporte técnico" },
@@ -62,24 +96,5 @@ export const professional: Experience[] = [
       { src: "/images/journey/ifsul-lab.jpg", width: 1600, height: 1200, alt: { en: "Computer lab at IFSul", pt: "Laboratório de informática do IFSul" } },
       { src: "/images/journey/ifsul-hardware.jpg", width: 900, height: 1600, alt: { en: "Open computer during maintenance", pt: "Computador aberto durante a manutenção" } },
     ],
-  },
-  {
-    period: { en: "March to June 2026", pt: "Março a junho de 2026" },
-    title: { en: "Customer service and e-commerce operations", pt: "Atendimento e operações de e-commerce" },
-    place: { en: "Terê, remote", pt: "Terê, remoto" },
-    description: {
-      en: "Customer support across several channels, store operations with Shopify and ERP, and AI automation for day-to-day processes.",
-      pt: "Atendimento em vários canais, operação da loja com Shopify e ERP, e automação com IA nos processos do dia a dia.",
-    },
-    logos: [logos.tere],
-  },
-  {
-    period: { en: "Ongoing", pt: "Em andamento" },
-    title: { en: "Independent product development", pt: "Desenvolvimento independente de produtos" },
-    place: { en: "Personal projects", pt: "Projetos pessoais" },
-    description: {
-      en: "Designing and building my own software, from the first idea to a version people can use, such as Truco River, which is online.",
-      pt: "Projeto e construo meus próprios softwares, da primeira ideia a uma versão que as pessoas possam usar, como o Truco River, que está no ar.",
-    },
   },
 ];

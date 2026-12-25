@@ -47,7 +47,7 @@ export const projects: Project[] = [
       pt: "Feito em dupla com Ygor Bitencourt. Orientador: Mateus Raeder. Coorientador: Roberto Bokowski.",
     },
     screenshots: [
-      { src: "/images/projects/edufinance.jpg", width: 1600, height: 759, alt: { en: "EduFinance sign-in screen", pt: "Tela de entrada do EduFinance" } },
+      { src: "/images/projects/edufinance.webp", width: 2560, height: 1440, alt: { en: "EduFinance sign-in screen", pt: "Tela de entrada do EduFinance" } },
     ],
     highlights: [
       {
@@ -110,7 +110,7 @@ export const projects: Project[] = [
       pt: "Projeto em grupo com Nick Gimenez, Bryan Darvel Cavalheiro, Helena Damaceno, Samuel e Manuela. Fiquei com a ingestão de dados.",
     },
     screenshots: [
-      { src: "/images/projects/impulsa.jpg", width: 1901, height: 946, alt: { en: "ImPulsa home screen", pt: "Tela inicial do ImPulsa" } },
+      { src: "/images/projects/impulsa.webp", width: 1901, height: 946, alt: { en: "ImPulsa home screen", pt: "Tela inicial do ImPulsa" } },
     ],
     highlights: [
       {
@@ -173,8 +173,8 @@ export const projects: Project[] = [
     github: "https://github.com/Mohamad-Aassaf/Truco-River",
     demo: "https://truco-river.vercel.app",
     screenshots: [
-      { src: "/images/projects/truco-river-game.jpg", width: 1916, height: 946, alt: { en: "A Truco River match against a bot", pt: "Partida do Truco River contra um bot" } },
-      { src: "/images/projects/truco-river.jpg", width: 1440, height: 765, alt: { en: "Truco River home screen", pt: "Tela inicial do Truco River" } },
+      { src: "/images/projects/truco-river-game.webp", width: 2560, height: 1440, alt: { en: "A Truco River match against a bot", pt: "Partida do Truco River contra um bot" } },
+      { src: "/images/projects/truco-river.webp", width: 2560, height: 1440, alt: { en: "Truco River home screen", pt: "Tela inicial do Truco River" } },
     ],
     highlights: [
       {
@@ -232,8 +232,9 @@ export const projects: Project[] = [
       pt: "Projeto em grupo com Arthur Soares Louis, Gabriela Schumacher, Bernardo Cavalheiro Pinho Sousa e Kleberson Alcântara.",
     },
     screenshots: [
-      { src: "/images/projects/fruki-home.png", width: 330, height: 527, alt: { en: "App home screen with the customers to visit first", pt: "Início do app, com os clientes para visitar primeiro" } },
-      { src: "/images/projects/fruki-whatsapp.png", width: 324, height: 520, alt: { en: "Preview of the suggestions sent by WhatsApp", pt: "Prévia das sugestões enviadas pelo WhatsApp" } },
+      { src: "/images/projects/fruki-home.webp", width: 1170, height: 2340, alt: { en: "App home screen with the customers to visit first", pt: "Início do app, com os clientes para visitar primeiro" } },
+      { src: "/images/projects/fruki-customer.webp", width: 1170, height: 2340, alt: { en: "Suggestions for a customer, each with its reasons", pt: "Sugestões para um cliente, cada uma com os motivos" } },
+      { src: "/images/projects/fruki-whatsapp.webp", width: 1170, height: 2340, alt: { en: "Preview of the suggestions sent by WhatsApp", pt: "Prévia das sugestões enviadas pelo WhatsApp" } },
     ],
     teamPhoto: {
       src: "/images/projects/fruki-team.jpg",
@@ -273,8 +274,8 @@ export const projects: Project[] = [
     ],
     process: [
       {
-        en: "Our team of five brought together the AI & Data and Java tracks to work on a problem proposed by Fruki Bebidas. We built the MVP, pitched it to an executive panel and finished among the four finalists.",
-        pt: "Nosso grupo de cinco pessoas juntou as trilhas de IA e Dados e de Java para resolver um problema proposto pela Fruki Bebidas. Construímos o MVP, apresentamos para uma banca executiva e ficamos entre os quatro finalistas.",
+        en: "Our team of five brought together the AI & Data and Java tracks to work on a problem proposed by Fruki Bebidas. We built the MVP, pitched it to an executive panel and finished among the four finalists. We then presented it again in front of all the other teams and companies.",
+        pt: "Nosso grupo de cinco pessoas juntou as trilhas de IA e Dados e de Java para resolver um problema proposto pela Fruki Bebidas. Construímos o MVP, apresentamos para uma banca executiva e ficamos entre os quatro finalistas. Depois, reapresentamos o projeto na frente de todas as outras equipes e empresas.",
       },
       {
         en: "The Spring Boot API validates and cleans the data, applies business rules and scores each product. It then limits similar items so the ranking stays varied.",
@@ -304,7 +305,7 @@ export const projects: Project[] = [
     technologies: ["Python", "FastAPI", "SQL", "n8n", "Ollama"],
     github: "https://github.com/Mohamad-Aassaf/GC_IA_Dados_2026",
     screenshots: [
-      { src: "/images/projects/cidadela-westeros.png", width: 1280, height: 960, alt: { en: "Interactive documentation of the Cidadela de Westeros API", pt: "Documentação interativa da API Cidadela de Westeros" } },
+      { src: "/images/projects/cidadela-westeros.webp", width: 2560, height: 1920, alt: { en: "Interactive documentation of the Cidadela de Westeros API", pt: "Documentação interativa da API Cidadela de Westeros" } },
     ],
     highlights: [
       {
