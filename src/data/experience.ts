@@ -16,7 +16,10 @@ const logos = {
   ifsul: { name: "IFSul", src: "/images/logos/ifsul.png", width: 723, height: 200, className: "h-11 w-auto" },
   geracaoCaldeira: { name: "Geração Caldeira", src: "/images/logos/geracao-caldeira.svg", width: 1506, height: 745, className: "h-16 w-auto" },
   institutoCaldeira: { name: "Instituto Caldeira", src: "/images/logos/instituto-caldeira.png", width: 254, height: 240, className: "h-16 w-auto" },
+  unisinos: { name: "Unisinos", src: "/images/logos/unisinos.svg", width: 126, height: 33, className: "h-11 w-auto" },
   teamlogic: { name: "TeamLogic IT", src: "/images/logos/teamlogic-it.png", width: 200, height: 200, className: "size-16 rounded-xl" },
+  // Fundo branco porque as letras são pretas.
+  teamlogicFull: { name: "TeamLogic IT, Your Technology Advisor", src: "/images/logos/teamlogic-it-full.png", width: 860, height: 245, className: "h-16 w-auto rounded-xl bg-white p-2.5" },
   tere: { name: "Terê", src: "/images/logos/tere.png", width: 81, height: 49, className: "h-10 w-auto" },
 } satisfies Record<string, Logo>;
 
@@ -30,7 +33,7 @@ export const academic: Experience[] = [
       en: "I will study with a scholarship granted by Instituto Caldeira and Unisinos in recognition of my dedication and motivation.",
       pt: "Vou estudar com uma bolsa concedida pelo Instituto Caldeira e pela Unisinos, em reconhecimento à minha dedicação e motivação.",
     },
-    logos: [logos.institutoCaldeira],
+    logos: [logos.unisinos],
   },
   {
     period: { en: "April 2023 to December 2026", pt: "Abril de 2023 a dezembro de 2026" },
@@ -47,13 +50,13 @@ export const academic: Experience[] = [
 export const professional: Experience[] = [
   {
     period: { en: "Starting in January 2027", pt: "A partir de janeiro de 2027" },
-    title: { en: "Independent Contractor – IT Support Intern", pt: "Independent Contractor – IT Support Intern" },
+    title: { en: "IT Support Intern", pt: "IT Support Intern" },
     place: { en: "TeamLogic IT · DTX Aerospace, Porto Alegre, Brazil", pt: "TeamLogic IT · DTX Aerospace, Porto Alegre, Brasil" },
     description: {
       en: "I will work with IT infrastructure and customer support.",
       pt: "Vou atuar com infraestrutura de TI e suporte ao cliente.",
     },
-    logos: [logos.teamlogic],
+    logos: [logos.teamlogic, logos.teamlogicFull],
   },
   {
     period: { en: "August to December 2026", pt: "Agosto a dezembro de 2026" },
