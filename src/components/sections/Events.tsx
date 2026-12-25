@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Reveal } from "@/components/animations/Reveal";
 import { Lightbox } from "@/components/ui/Lightbox";
+import { PhotoSwap } from "@/components/ui/PhotoSwap";
 import type { Dictionary } from "@/data/dictionary";
 import { events, highlight, otherEvents, type EventItem } from "@/data/events";
 import type { Lang } from "@/lib/i18n";
@@ -79,19 +80,7 @@ export function Events({ lang, t }: { lang: Lang; t: Dictionary["events"] }) {
 function EventCard({ event: { title, place, description, photos }, lang }: { event: EventItem; lang: Lang }) {
   return (
     <>
-      <Lightbox photos={photos} lang={lang} className="relative block w-full overflow-hidden rounded-xl border border-line transition-colors hover:border-sky/50">
-        <Image
-          src={photos[0].src}
-          width={photos[0].width}
-          height={photos[0].height}
-          alt=""
-          sizes="(min-width: 1024px) 600px, (min-width: 640px) 46vw, 92vw"
-          className={`aspect-3/2 w-full object-cover ${photos[0].width > photos[0].height ? "object-[50%_20%]" : ""}`}
-        />
-        {photos.length > 1 && (
-          <span aria-hidden className="absolute right-3 bottom-3 rounded-full bg-ink/85 px-3 py-1 font-mono text-xs">1 / {photos.length}</span>
-        )}
-      </Lightbox>
+      <PhotoSwap photos={photos} lang={lang} />
       <h3 className="mt-5 text-2xl leading-tight font-medium tracking-tight">{title[lang]}</h3>
       {place && <p className="mt-1 text-sm text-sky">{place}</p>}
       <p className="mt-3 leading-relaxed text-muted">{description[lang]}</p>
